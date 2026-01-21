@@ -15,11 +15,11 @@ version = "1.0.0"
 display_name = "Nostalgia 64"
 
 # The description that will show up when this mod is displayed in the mod menu. This should be human readable.
-description =  "TODO Description."
+description =  "More than 9 worlds, 100 Jiggies, 115 Mumbo tokens, 1000 notes... and much more!"
 
 # A short description that will show up in this mod's entry in the mod list. This should be human readable and kept short
 # to prevent it from being cut off due to the limited space.
-short_description = "TODO Short Description."
+short_description = "Visit several N64 classics with Banjo & Kazooie!"
 
 # Authors of this mod.
 authors = [ "Kurko Mods" ]
