@@ -12,7 +12,7 @@ id = "bk_nostalgia_64"
 version = "1.0.0"
 
 # The name that will show up for this mod in the mod menu. This should be human readable.
-display_name = "Nostalgia 64"
+display_name = "BK Nostalgia 64"
 
 # The description that will show up when this mod is displayed in the mod menu. This should be human readable.
 description =  "More than 9 worlds, 100 Jiggies, 115 Mumbo tokens, 1000 notes... and much more!"
