@@ -1,6 +1,6 @@
 # Nostalgia 64 Recomp
 
-This is the new code written for the recomp version of BK Nostalgia 64. This repo expects mod_syms.bin and mod_binary.bin from the romhack tool to be placed in the root folder before building.
+This repository contains the new code written for the Banjo: Recompiled version of the Banjo-Kazooie mod **BK Nostalgia 64** by Kurko Mods.
 
 ### Build steps
 
